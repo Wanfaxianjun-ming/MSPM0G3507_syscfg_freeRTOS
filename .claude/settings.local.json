@@ -1,0 +1,14 @@
+{
+  "env": {
+    "CLAUDE_CODE_DISABLE_EXPERIMENTAL_BETAS": "1"
+  },
+  "permissions": {
+    "allow": [
+      "Read(//E/Software/ti/ccstudio/mspm0_sdk_2_11_00_07/**)",
+      "Read(//E/Software/ti/ccstudio/mspm0_sdk_2_10_00_04/**)",
+      "Read(//E/Software/ti/ccstudio/ccs/utils/sysconfig_1.28.0/**)",
+      "Read(//E/Software/ti/ccstudio/sysconfig_1.26.2/**)",
+      "Read(//E/Software/ti/ccstudio/ti_cgt_arm_llvm_4.0.2.LTS/**)"
+    ]
+  }
+}

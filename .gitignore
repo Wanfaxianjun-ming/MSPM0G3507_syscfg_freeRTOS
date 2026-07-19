@@ -1,0 +1,54 @@
+# Eclipse/CCS 项目文件
+.metadata/
+.settings/
+.launches/
+.cproject
+.project
+.ccsproject
+
+# 编译输出
+Debug/
+Release/
+*.out
+*.map
+*.xml
+*.o
+*.d
+*.obj
+*.elf
+*.hex
+*.bin
+
+# 系统文件
+.DS_Store
+Thumbs.db
+*.swp
+*.swo
+*~
+
+# IDE 配置
+.vscode/
+.idea/
+*.iml
+
+# TI 工具生成的文件
+targetConfigs/
+*.ccxml
+*.launch
+*.cmd.genlibs
+
+# 临时文件
+*.tmp
+*.bak
+*.log
+
+# FreeRTOS 编译输出
+*.a
+*.lst
+
+# 保留这些文件
+!device.cmd.genlibs
+!*.syscfg
+!*.c
+!*.h
+!*.md

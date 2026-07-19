@@ -1,0 +1,40 @@
+# ===== CCS / Eclipse IDE 配置文件 =====
+# .cproject 和 .project 包含本机绝对路径（SDK、编译器路径等）
+# 不同电脑上路径不同，拉取后会导致 CCS 无法编译
+.cproject
+.ccsproject
+.project
+.settings/
+.theia/
+.agents/
+
+# ===== VSCode 配置（含本机 SDK 路径）=====
+.vscode/
+
+# ===== AI 工具本地配置 =====
+# settings.local.json 含本机 SDK 绝对路径
+.claude/
+.codex/
+
+# ===== clangd 自动生成（文件自己都写了不要加入版本控制）=====
+.clangd
+
+# ===== 生成的文档（从 .md 生成的）=====
+README.html
+
+# ===== Debug 编译输出目录（全部由编译器和 SysConfig 自动生成）=====
+Debug/
+
+# ===== 编辑器/IDE 临时文件 =====
+*.swp
+*.swo
+*~
+.idea/
+
+# ===== 操作系统生成文件 =====
+Thumbs.db
+Desktop.ini
+.DS_Store
+
+# ===== SysConfig 备份文件 =====
+*.syscfg.bak
